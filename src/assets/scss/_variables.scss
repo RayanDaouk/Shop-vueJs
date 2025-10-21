@@ -1,0 +1,31 @@
+$breakpoints: (
+  small: 601px,
+  medium: 768px,
+  large: 1024px,
+  xlarge: 1280px,
+  wide: 1440px,
+);
+
+:root {
+  --font-family: 'Roboto', 'sans-serif';
+
+  --primary-1: #3498bd;
+  --primary-light: #7ed2f1;
+  --primary-2: #2980b9;
+  --danger-1: #e74c3c;
+  --danger-2: #c0392b;
+  --success-1: #2ecc71;
+  --success-2: #27ae60;
+  --gray-1: #f6f6f6;
+  --gray-2: #ddd;
+  --gray-3: #34495a;
+  --text-color: #444;
+  --text-primary-color: #ffff;
+
+  --border: 1px solid var(--gray-2);
+  --border-radius: 4px;
+
+  @each $key, $value in $breakpoints {
+    --breakpoint-#{$key}: #{$value};
+  }
+}
